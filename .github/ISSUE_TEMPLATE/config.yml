@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or start a discussion
+    url: https://github.com/orgs/aidops/discussions
+    about: For open-ended questions, design discussions, and general feedback.
+  - name: Browse the schema
+    url: https://schema.aidops.org
+    about: Before proposing a change, check whether the concept or property already exists.
+  - name: Report a security concern
+    url: https://github.com/aidops/.github/blob/main/SECURITY.md
+    about: Use the private reporting process instead of a public issue.

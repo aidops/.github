@@ -1,0 +1,94 @@
+name: Schema change
+description: Propose a new or modified concept, property, vocabulary, or profile.
+title: "[Schema] "
+labels: ["schema", "proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to propose a change to the AidOps schema: a new concept, a new property, a new vocabulary, a new profile, or a modification to an existing one.
+
+        Before filing, please check [schema.aidops.org](https://schema.aidops.org) and [publicschema.org](https://publicschema.org) to see whether what you are proposing already exists, or belongs in PublicSchema rather than AidOps.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - New concept
+        - New property
+        - New vocabulary
+        - New profile
+        - Modification to an existing item
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Proposed name or path
+      description: PascalCase for concepts, snake_case for properties, kebab-case for vocabularies.
+      placeholder: "e.g. FoodSecurityProfile, acute_malnutrition_severity, hdds-food-groups"
+    validations:
+      required: true
+
+  - type: textarea
+    id: definition
+    attributes:
+      label: Proposed definition
+      description: Plain language, written for a practitioner. One to three sentences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What problem does this solve? Which programs or systems need it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: standards
+    attributes:
+      label: Source standards or references
+      description: Which established standards does this align with? Link to the source (WFP, FAO, WHO, FANTA, Shelter Cluster, IOM DTM, etc.).
+    validations:
+      required: false
+
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Overlap with existing items
+      description: Does this overlap with an existing AidOps or PublicSchema item? How does it differ?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      description: Where does this belong?
+      options:
+        - AidOps (humanitarian-specific)
+        - PublicSchema (broadly applicable across public service delivery)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example values or instances
+      description: Concrete examples that illustrate the proposal.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any related issues, discussions, or prior art.
+    validations:
+      required: false

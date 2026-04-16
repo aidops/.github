@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a problem with an AidOps repository, build artifact, or website.
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a report. Please fill in the fields below so maintainers can reproduce and triage the issue quickly.
+
+  - type: input
+    id: affected
+    attributes:
+      label: Affected repository or site
+      description: Which repository, build artifact, or page on schema.aidops.org is involved?
+      placeholder: "e.g. schema_aidops_org, dist/vocabulary.json, schema.aidops.org/profiles/FoodSecurityProfile"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A clear and concise description of the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the behavior. Include commands, file paths, and URLs where relevant.
+      placeholder: |
+        1. Run `just build`
+        2. Open `dist/vocabulary.json`
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What actually happened? Include error messages and screenshots if helpful.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Repository commit SHA, tag, or the build timestamp from the site footer.
+      placeholder: "e.g. commit a1b2c3d or schema.aidops.org build 2026-04-16"
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, Node version, browser (whichever is relevant).
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help, including links to related issues.
+    validations:
+      required: false
